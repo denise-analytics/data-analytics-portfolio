@@ -1,0 +1,1067 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Portfólio profissional de Denise Duarte. Análise de Dados, SQL, Python, Business Intelligence e soluções orientadas a negócios.">
+
+    <title>Denise Duarte | Portfólio de Análise de Dados</title>
+
+    <style>
+        :root {
+            --vinho: #410A0D;
+            --rosa: #D9BFC1;
+            --grafite: #333333;
+            --cinza: #666666;
+            --gelo: #F8F9FA;
+            --branco: #FFFFFF;
+            --borda: #E2E8F0;
+            --texto-secundario: #595959;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--branco);
+            color: var(--grafite);
+            line-height: 1.7;
+        }
+
+        a {
+            color: var(--vinho);
+            text-decoration: none;
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--vinho);
+            outline-offset: 5px;
+        }
+
+        .container {
+            width: min(90%, 1100px);
+            margin: 0 auto;
+        }
+
+        /* Navegação */
+
+        header {
+            border-bottom: 1px solid var(--borda);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            padding: 25px 0;
+        }
+
+        .marca {
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--vinho);
+        }
+
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 26px;
+        }
+
+        .menu a {
+            font-size: 14px;
+            color: var(--grafite);
+        }
+
+        .menu a:hover {
+            color: var(--vinho);
+        }
+
+        /* Apresentação principal */
+
+        .hero {
+            padding: 60px 0 55px;
+            border-bottom: 1px solid var(--borda);
+        }
+
+        .rotulo {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--texto-secundario);
+        }
+
+        .detalhe {
+            width: 50px;
+            height: 4px;
+            background: var(--rosa);
+            margin: 24px 0;
+            border-radius: 4px;
+        }
+
+        h1 {
+            max-width: 850px;
+            font-size: clamp(36px, 6vw, 64px);
+            line-height: 1.15;
+            letter-spacing: -2px;
+            color: var(--vinho);
+            margin-bottom: 10px;
+        }
+
+        .titulo-profissional {
+            font-size: clamp(22px, 3.5vw, 32px);
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 12px;
+        }
+
+        .subtitulo {
+            font-size: clamp(18px, 3vw, 24px);
+            font-weight: 500;
+            margin-bottom: 14px;
+        }
+
+        .tecnologias-hero {
+            color: var(--texto-secundario);
+            font-size: 15px;
+        }
+
+        .botoes {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 32px;
+        }
+
+        .botao {
+            display: inline-block;
+            padding: 13px 24px;
+            border: 1px solid var(--vinho);
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .botao-principal {
+            background: var(--vinho);
+            color: var(--branco);
+        }
+
+        .botao-principal:hover {
+            background: #65252B;
+        }
+
+        .botao-secundario:hover {
+            background: var(--vinho);
+            color: var(--branco);
+        }
+
+        /* Seções */
+
+        section {
+            padding: 45px 0;
+        }
+
+        h2 {
+            font-size: clamp(25px, 4vw, 34px);
+            line-height: 1.3;
+            color: var(--vinho);
+            margin-bottom: 24px;
+        }
+
+        .sobre {
+            border-bottom: 1px solid var(--borda);
+        }
+
+        .sobre .rotulo {
+            color: var(--vinho);
+            margin-bottom: 14px;
+        }
+
+        .sobre h2 {
+            color: var(--grafite);
+        }
+
+        .sobre p:not(.rotulo) {
+            max-width: 850px;
+            color: var(--texto-secundario);
+            margin-bottom: 15px;
+        }
+
+        /* Projetos */
+
+        .cabecalho-secao {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 15px;
+            margin-bottom: 12px;
+        }
+
+        .descricao-secao {
+            color: var(--texto-secundario);
+            margin-bottom: 32px;
+        }
+
+        .grade-projetos {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+        }
+
+        .projeto {
+            display: flex;
+            flex-direction: column;
+            background: var(--gelo);
+            border: 1px solid var(--borda);
+            border-radius: 8px;
+            padding: 22px;
+            min-width: 0;
+            transition: border-color 0.2s, transform 0.2s;
+        }
+
+        .projeto:hover {
+            border-color: var(--vinho);
+            transform: translateY(-3px);
+        }
+
+        .numero-projeto {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            color: var(--vinho);
+            margin-bottom: 12px;
+        }
+
+        .numero-projeto::before {
+            content: "";
+            width: 20px;
+            height: 3px;
+            background: var(--rosa);
+        }
+
+        .projeto h3 {
+            font-size: 21px;
+            line-height: 1.4;
+            margin-bottom: 12px;
+        }
+
+        .categoria {
+            font-size: 12px;
+            color: var(--texto-secundario);
+            margin-bottom: 12px;
+        }
+
+        .indicador {
+            padding: 12px 0;
+        }
+
+        .indicador strong {
+            display: block;
+            font-size: 36px;
+            line-height: 1.2;
+            color: var(--vinho);
+            letter-spacing: -1px;
+        }
+
+        .indicador span {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--texto-secundario);
+        }
+
+        .descricao-projeto {
+            font-size: 14px;
+            color: var(--texto-secundario);
+            margin-bottom: 14px;
+            flex-grow: 1;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin-bottom: 14px;
+        }
+
+        .tag {
+            padding: 4px 10px;
+            background: var(--branco);
+            border: 1px solid var(--borda);
+            border-radius: 4px;
+            font-size: 11px;
+            color: var(--grafite);
+        }
+
+        .link-projeto {
+            display: block;
+            padding-top: 18px;
+            border-top: 1px solid var(--borda);
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .link-projeto:hover {
+            text-decoration: underline;
+        }
+
+        .todos-projetos {
+            text-align: center;
+            margin-top: 36px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* Galeria de dashboards */
+
+        .galeria {
+            border-top: 1px solid var(--borda);
+        }
+
+        .grade-dashboards {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+        }
+
+        .dashboard {
+            border: 1px solid var(--borda);
+            border-radius: 8px;
+            padding: 16px;
+            min-width: 0;
+        }
+
+        .dashboard h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .dashboard img {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16 / 10;
+            object-fit: contain;
+            background: var(--gelo);
+        }
+
+        .dashboard figcaption {
+            font-size: 13px;
+            margin-top: 10px;
+        }
+
+        .dashboard a:hover {
+            text-decoration: underline;
+        }
+
+        /* Competências */
+
+        .competencias {
+            border-top: 1px solid var(--borda);
+        }
+
+        .grade-competencias {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .competencia {
+            padding: 24px;
+            border: 1px solid var(--borda);
+            border-radius: 6px;
+        }
+
+        .competencia h3 {
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .competencia p {
+            font-size: 14px;
+            color: var(--texto-secundario);
+        }
+
+        /* Contato */
+
+        .contato {
+            background: var(--vinho);
+            color: var(--branco);
+            padding: 55px 40px;
+            border-radius: 8px;
+            margin-bottom: 50px;
+        }
+
+        .contato h2 {
+            color: var(--branco);
+            margin-bottom: 15px;
+        }
+
+        .contato p {
+            max-width: 700px;
+            font-size: 15px;
+        }
+
+        .links-contato {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 26px;
+            margin-top: 26px;
+        }
+
+        .links-contato a {
+            color: var(--rosa);
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .links-contato a:hover {
+            text-decoration: underline;
+        }
+
+        .links-contato a:focus-visible {
+            outline-color: var(--branco);
+        }
+
+        /* Rodapé */
+
+        footer {
+            border-top: 1px solid var(--borda);
+            padding: 25px 0;
+            text-align: center;
+            color: var(--texto-secundario);
+            font-size: 12px;
+        }
+
+        /* Responsividade */
+
+        @media (max-width: 650px) {
+            nav {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 15px;
+            }
+
+            .menu {
+                gap: 18px;
+            }
+
+            .hero {
+                padding: 40px 0;
+            }
+
+            h1 {
+                letter-spacing: -1px;
+            }
+
+            section {
+                padding: 45px 0;
+            }
+
+            .grade-projetos,
+            .grade-dashboards,
+            .grade-competencias {
+                grid-template-columns: 1fr;
+            }
+
+            .projeto {
+                padding: 18px;
+            }
+
+            .contato {
+                padding: 32px 24px;
+            }
+
+            .cabecalho-secao {
+                flex-wrap: wrap;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+
+            .projeto:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navegação -->
+
+    <header>
+        <nav class="container" aria-label="Navegação principal">
+
+            <a class="marca" href="#">PORTFÓLIO</a>
+
+            <div class="menu">
+                <a href="#sobre">Sobre</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#competencias">Competências</a>
+                <a href="#contato">Contato</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- Apresentação -->
+
+        <section class="hero">
+
+            <p class="rotulo">Portfólio profissional</p>
+
+            <div class="detalhe"></div>
+
+            <h1>Denise Duarte</h1>
+
+            <p class="titulo-profissional">
+                Análise de Dados &amp; Business Intelligence
+            </p>
+
+            <p class="subtitulo">
+                Conectando dados, processos e resultados.
+            </p>
+
+            <p class="tecnologias-hero">
+                Python · SQL · Tableau · Power BI
+            </p>
+
+            <div class="botoes">
+
+                <a class="botao botao-principal" href="#projetos">
+                    Explorar projetos
+                </a>
+
+                <a class="botao botao-secundario"
+                   href="https://www.linkedin.com/in/denise-duarte-analytics/"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Sobre mim -->
+
+        <section class="sobre" id="sobre">
+
+            <p class="rotulo">Sobre mim</p>
+
+            <h2>Experiência que conecta dados e negócios.</h2>
+
+            <p>
+                Atuo com Análise de Dados, combinando conhecimentos
+                técnicos em Python, SQL e Business Intelligence com
+                mais de 12 anos de experiência em gestão,
+                administração e operações.
+            </p>
+
+            <p>
+                Meu foco é transformar dados em informações relevantes
+                para a tomada de decisão, identificando oportunidades
+                de melhoria, acompanhando indicadores de desempenho
+                e apoiando estratégias de negócio.
+            </p>
+
+        </section>
+
+        <!-- Projetos selecionados -->
+
+        <section id="projetos">
+
+            <div class="cabecalho-secao">
+                <h2>Projetos selecionados</h2>
+                <span class="rotulo">01 — 06</span>
+            </div>
+
+            <p class="descricao-secao">
+                Projetos que demonstram a aplicação de dados
+                na resolução de problemas de negócio.
+            </p>
+
+            <div class="grade-projetos">
+
+                <!-- Projeto 01 -->
+
+                <article class="projeto">
+
+                    <p class="numero-projeto">01 / PROJETO</p>
+
+                    <h3>Análise de Desempenho Operacional</h3>
+
+                    <p class="categoria">
+                        CallMeMaybe · Telecomunicações
+                    </p>
+
+                    <div class="indicador">
+                        <strong>304</strong>
+                        <span>Operadores com sinais para investigação</span>
+                    </div>
+
+                    <p class="descricao-projeto">
+                        Análise de 806.709 chamadas e 1.092 operadores
+                        para priorizar o acompanhamento operacional.
+                        A sinalização não comprova ineficiência.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Tableau</span>
+                        <span class="tag">KPIs</span>
+                        <span class="tag">Estatística</span>
+                    </div>
+
+                    <a class="link-projeto"
+                       href="https://github.com/denise-analytics/callmemaybe-operator-analysis"
+                       target="_blank" rel="noopener noreferrer">
+                        Ver projeto completo ↗
+                    </a>
+
+                </article>
+
+                <!-- Projeto 02 -->
+
+                <article class="projeto">
+
+                    <p class="numero-projeto">02 / PROJETO</p>
+
+                    <h3>Análise de Banco de Dados</h3>
+
+                    <p class="categoria">
+                        Plataforma de livros · SQL
+                    </p>
+
+                    <div class="indicador">
+                        <strong>4,29 / 5</strong>
+                        <span>
+                            Maior nota média entre os registros
+                            de autores elegíveis
+                        </span>
+                    </div>
+
+                    <p class="descricao-projeto">
+                        Consultas SQL em um catálogo de 1.000 livros
+                        para identificar padrões de avaliação e propor
+                        melhorias na apresentação de notas e resenhas.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">SQL</span>
+                        <span class="tag">SQLite</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Banco de dados</span>
+                    </div>
+
+                    <a class="link-projeto"
+                       href="https://github.com/denise-analytics/book-service-sql-analysis"
+                       target="_blank" rel="noopener noreferrer">
+                        Ver projeto completo ↗
+                    </a>
+
+                </article>
+
+                <!-- Projeto 03 -->
+
+                <article class="projeto">
+
+                    <p class="numero-projeto">03 / PROJETO</p>
+
+                    <h3>Análise de Retenção de Clientes</h3>
+
+                    <p class="categoria">
+                        Model Fitness · Machine Learning
+                    </p>
+
+                    <div class="indicador">
+                        <strong>93,5%</strong>
+                        <span>
+                            Acurácia da regressão logística na validação
+                        </span>
+                    </div>
+
+                    <p class="descricao-projeto">
+                        Análise de 4.000 clientes e cinco segmentos.
+                        Um segmento apresentou rotatividade de 52,62%,
+                        orientando propostas de retenção.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Scikit-learn</span>
+                        <span class="tag">Classificação</span>
+                        <span class="tag">Segmentação</span>
+                    </div>
+
+                    <a class="link-projeto"
+                       href="https://github.com/denise-analytics/model-fitness-churn-analysis"
+                       target="_blank" rel="noopener noreferrer">
+                        Ver projeto completo ↗
+                    </a>
+
+                </article>
+
+                <!-- Projeto 04 -->
+
+                <article class="projeto">
+
+                    <p class="numero-projeto">04 / PROJETO</p>
+
+                    <h3>Dashboard de Tendências</h3>
+
+                    <p class="categoria">
+                        YouTube · Business Intelligence
+                    </p>
+
+                    <div class="indicador">
+                        <strong>27,9%</strong>
+                        <span>Participação da categoria Entertainment</span>
+                    </div>
+
+                    <p class="descricao-projeto">
+                        Dashboard de cinco mercados: Entertainment
+                        liderou com 95.008 ocorrências, apoiando
+                        o planejamento de anúncios em vídeo.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">Tableau</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Dashboard</span>
+                        <span class="tag">Visualização</span>
+                    </div>
+
+                    <a class="link-projeto"
+                       href="https://github.com/denise-analytics/youtube-trending-dashboard"
+                       target="_blank" rel="noopener noreferrer">
+                        Ver projeto completo ↗
+                    </a>
+
+                </article>
+
+                <!-- Projeto 05 -->
+
+                <article class="projeto">
+
+                    <p class="numero-projeto">05 / PROJETO</p>
+
+                    <h3>Análise de Marketing</h3>
+
+                    <p class="categoria">
+                        Y.Afisha · Marketing Analytics
+                    </p>
+
+                    <div class="indicador">
+                        <strong>≈ 6,5%</strong>
+                        <span>
+                            Retenção média no mês seguinte à aquisição
+                        </span>
+                    </div>
+
+                    <p class="descricao-projeto">
+                        Análise de coortes, CAC, LTV e ROMI.
+                        A fonte com menor CAC apresentou retorno
+                        negativo, evidenciando a importância
+                        da avaliação conjunta.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">CAC</span>
+                        <span class="tag">LTV</span>
+                        <span class="tag">Coortes</span>
+                    </div>
+
+                    <a class="link-projeto"
+                       href="https://github.com/denise-analytics/yafisha-marketing-analysis"
+                       target="_blank" rel="noopener noreferrer">
+                        Ver projeto completo ↗
+                    </a>
+
+                </article>
+
+                <!-- Projeto 06 -->
+
+                <article class="projeto">
+
+                    <p class="numero-projeto">06 / PROJETO</p>
+
+                    <h3>Análise de Funil e Teste A/A/B</h3>
+
+                    <p class="categoria">
+                        Aplicativo móvel · Product Analytics
+                    </p>
+
+                    <div class="indicador">
+                        <strong>38,09%</strong>
+                        <span>
+                            Perda relativa entre a tela principal
+                            e a de ofertas
+                        </span>
+                    </div>
+
+                    <p class="descricao-projeto">
+                        Análise de 7.534 usuários e 20 testes estatísticos.
+                        Não foram encontradas diferenças significativas
+                        após a correção de Bonferroni.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">SciPy</span>
+                        <span class="tag">Funil</span>
+                        <span class="tag">Testes A/B</span>
+                    </div>
+
+                    <a class="link-projeto"
+                       href="https://github.com/denise-analytics/mobile-app-funnel-aab-test-analysis"
+                       target="_blank" rel="noopener noreferrer">
+                        Ver projeto completo ↗
+                    </a>
+
+                </article>
+
+            </div>
+
+            <div class="todos-projetos">
+
+                <a href="https://github.com/denise-analytics?tab=repositories"
+                   target="_blank" rel="noopener noreferrer">
+                    Explorar todos os projetos no GitHub ↗
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Dashboards em destaque -->
+
+        <section class="galeria" id="dashboards">
+
+            <h2>Dashboards em destaque</h2>
+
+            <p class="descricao-secao">
+                Visualizações desenvolvidas para apoiar decisões de negócio.
+            </p>
+
+            <div class="grade-dashboards">
+
+                <!-- Dashboard CallMeMaybe -->
+
+                <figure class="dashboard">
+
+                    <h3>CallMeMaybe — Eficiência operacional</h3>
+
+                    <a href="images/callmemaybe-dashboard.webp"
+                       target="_blank" rel="noopener noreferrer">
+
+                        <img src="images/callmemaybe-dashboard.webp"
+                             alt="Dashboard de eficiência operacional com indicadores e tabela de operadores"
+                             width="1118"
+                             height="724"
+                             loading="lazy">
+
+                    </a>
+
+                    <figcaption>
+
+                        <a href="images/callmemaybe-dashboard.webp"
+                           target="_blank" rel="noopener noreferrer">
+                            Ampliar imagem ↗
+                        </a>
+
+                        ·
+
+                        <a href="https://github.com/denise-analytics/callmemaybe-operator-analysis"
+                           target="_blank" rel="noopener noreferrer">
+                            Ver projeto ↗
+                        </a>
+
+                    </figcaption>
+
+                </figure>
+
+                <!-- Dashboard YouTube -->
+
+                <figure class="dashboard">
+
+                    <h3>YouTube — Tendências de vídeos</h3>
+
+                    <a href="images/youtube-dashboard.webp"
+                       target="_blank" rel="noopener noreferrer">
+
+                        <img src="images/youtube-dashboard.webp"
+                             alt="Dashboard de tendências do YouTube por categoria e região"
+                             width="1299"
+                             height="799"
+                             loading="lazy">
+
+                    </a>
+
+                    <figcaption>
+
+                        <a href="images/youtube-dashboard.webp"
+                           target="_blank" rel="noopener noreferrer">
+                            Ampliar imagem ↗
+                        </a>
+
+                        ·
+
+                        <a href="https://public.tableau.com/app/profile/denise.duarte2886/viz/DashboarddeTendnciasdoYouTube_17914333984600/DashboarddetendnciasdoYouTube"
+                           target="_blank" rel="noopener noreferrer">
+                            Dashboard interativo ↗
+                        </a>
+
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+        </section>
+
+        <!-- Competências técnicas -->
+
+        <section class="competencias" id="competencias">
+
+            <h2>Competências técnicas</h2>
+
+            <div class="grade-competencias">
+
+                <article class="competencia">
+
+                    <h3>Programação e dados</h3>
+
+                    <p>
+                        Python · SQL · Pandas · NumPy · SQLite · PostgreSQL
+                    </p>
+
+                </article>
+
+                <article class="competencia">
+
+                    <h3>Business Intelligence</h3>
+
+                    <p>
+                        Tableau · Power BI · Excel · Dashboards · KPIs
+                    </p>
+
+                </article>
+
+                <article class="competencia">
+
+                    <h3>Análise estatística</h3>
+
+                    <p>
+                        Testes A/B · Testes de hipóteses · Análise exploratória
+                    </p>
+
+                </article>
+
+                <article class="competencia">
+
+                    <h3>Machine Learning</h3>
+
+                    <p>
+                        Classificação · Regressão · Segmentação · Scikit-learn
+                    </p>
+
+                </article>
+
+                <article class="competencia">
+
+                    <h3>Visualização de dados</h3>
+
+                    <p>
+                        Matplotlib · Seaborn · Plotly · Streamlit
+                    </p>
+
+                </article>
+
+                <article class="competencia">
+
+                    <h3>Versionamento e documentação</h3>
+
+                    <p>
+                        Git · GitHub · Jupyter Notebook · VS Code
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Contato -->
+
+        <section class="contato" id="contato">
+
+            <h2>Vamos conversar?</h2>
+
+            <p>
+                Conectando conhecimento técnico e experiência
+                de negócio a novas oportunidades profissionais.
+            </p>
+
+            <div class="links-contato">
+
+                <a href="https://www.linkedin.com/in/denise-duarte-analytics/"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+
+                <a href="https://github.com/denise-analytics"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+
+                <a href="mailto:denise.analytics@gmail.com">
+                    E-mail ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+
+    <footer>
+
+        <div class="container">
+            Denise Duarte · Portfólio de Análise de Dados
+        </div>
+
+    </footer>
+
+</body>
+</html>

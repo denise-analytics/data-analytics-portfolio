@@ -1,107 +1,91 @@
-# 📊 Portfólio de Análise de Dados | Denise Duarte
+# Portfólio de Análise de Dados | Denise Duarte
 
-Olá! 👋  
-Sou Analista de Dados Júnior em transição de carreira, com mais de 12 anos de experiência na área administrativa. Trago uma forte visão de negócio, organização e pensamento analítico para apoiar a tomada de decisão baseada em dados.
+**Conectando dados, processos e resultados.**
 
-Este portfólio reúne projetos práticos de Análise de Dados, com foco em:
+## Sobre mim
 
-- Limpeza e preparação de dados  
-- Análise exploratória  
-- Estatística aplicada  
-- Visualização  
-- Entrega de produtos analíticos  
+Atuo com Análise de Dados, combinando conhecimentos técnicos em Python, SQL e Business Intelligence com mais de 12 anos de experiência em gestão, administração e operações.
 
----
+Meu foco é transformar dados em informações relevantes para a tomada de decisão, identificando oportunidades de melhoria, acompanhando indicadores de desempenho e apoiando estratégias de negócio.
 
-## ⭐ Projeto em Destaque
+## Projetos em destaque
 
-### 🚗 Dashboard Interativo — Anúncios de Veículos Usados
+### 1. Análise de Desempenho Operacional — CallMeMaybe
 
-Aplicação web interativa desenvolvida em **Streamlit** para análise exploratória de anúncios de veículos usados nos Estados Unidos.
+Avaliação do desempenho de operadores de telecomunicações por meio de indicadores operacionais, análise estatística e dashboards interativos.
 
-**Objetivo:**  
-Permitir a exploração visual de padrões de preço e quilometragem por meio de um dashboard acessível e público.
+**Tecnologias:** Python, Pandas, SciPy e Tableau.
 
-**Principais atividades:**
-- Análise exploratória dos dados  
-- Preparação dos dados para visualização  
-- Desenvolvimento de dashboard interativo  
-- Deploy da aplicação em nuvem  
+[Ver projeto completo](https://github.com/denise-analytics/callmemaybe-operator-analysis)
 
-**Tecnologias:**  
-Python | Pandas | Plotly | Streamlit | Git | Render  
+### 2. Análise de Banco de Dados — Plataforma de Livros
 
-🔗 **Repositório:**  
-https://github.com/denise-analytics/streamlit-vehicle-dashboard  
+Exploração de um banco de dados relacional para identificar padrões de avaliação, comportamento dos usuários e oportunidades para o desenvolvimento de produtos.
 
-🌐 **Aplicação online:**  
-https://sprint5-streamlit.onrender.com/  
+**Tecnologias:** SQL, SQLite e Python.
 
----
+[Ver projeto completo](https://github.com/denise-analytics/book-service-sql-analysis)
 
-## 📊 Outros Projetos
+### 3. Análise de Retenção de Clientes — Model Fitness
 
-### 🎮 Game Sales Analysis — Video Game Market Insights
+Identificação de fatores associados à rotatividade de clientes, segmentação de perfis e desenvolvimento de estratégias de retenção.
 
-Estudo de caso analítico baseado em dados históricos de vendas de videogames até 2016.
+**Tecnologias:** Python, Pandas e Scikit-learn.
 
-**Objetivo:**  
-Identificar padrões que determinam o sucesso comercial de um jogo e apoiar decisões estratégicas de marketing e investimento.
+[Ver projeto completo](https://github.com/denise-analytics/model-fitness-churn-analysis)
 
-**Principais análises:**
-- Limpeza e preparação de dados  
-- Análise exploratória de vendas por plataforma, gênero e região  
-- Testes de hipóteses estatísticas  
-- Geração de insights orientados a negócio  
+### 4. Dashboard de Tendências — YouTube
 
-**Tecnologias:**  
-Python | Pandas | Matplotlib | Seaborn | SciPy | Jupyter Notebook  
+Análise de tendências de vídeos em diferentes mercados, com desenvolvimento de dashboard interativo para acompanhamento de categorias e padrões regionais.
 
-🔗 **Repositório:**  
-https://github.com/denise-analytics/game-sales-analysis  
+**Tecnologias:** Python, Pandas e Tableau.
 
-📄 Relatório final em PDF disponível no repositório  
+[Ver projeto completo](https://github.com/denise-analytics/youtube-trending-dashboard)
 
----
+### 5. Análise de Marketing — Y.Afisha
 
-### 📊 SQL Sales Analysis
+Avaliação do comportamento dos usuários, desempenho dos canais de aquisição e retorno dos investimentos em marketing por meio de indicadores como CAC, LTV e ROMI.
 
-Projeto de análise de vendas utilizando **SQL**, com foco em consultas fundamentais aplicadas a um contexto de negócio.
+**Tecnologias:** Python, Pandas, Matplotlib e Seaborn.
 
-**Objetivo:**  
-Analisar dados de vendas para identificar padrões de consumo, desempenho de produtos e comportamento de clientes.
+[Ver projeto completo](https://github.com/denise-analytics/yafisha-marketing-analysis)
 
-**Principais análises:**
-- Faturamento por categoria de produto  
-- Total gasto por cliente  
-- Volume de pedidos ao longo do tempo  
+### 6. Análise de Funil de Conversão e Teste A/A/B
 
-**Tecnologias:**  
-SQL (SQLite)  
+Investigação do comportamento dos usuários em um aplicativo, identificação de perdas no funil de conversão e avaliação estatística de uma alteração na interface.
 
-🔗 **Repositório:**  
-https://github.com/denise-analytics/sql-sales-analysis  
+**Tecnologias:** Python, Pandas, NumPy e SciPy.
 
----
+[Ver projeto completo](https://github.com/denise-analytics/mobile-app-funnel-aab-test-analysis)
 
-## 🛠️ Habilidades Técnicas
+## Competências técnicas
 
-- Python  
-- Pandas | NumPy  
-- Análise Exploratória de Dados (EDA)  
-- Estatística básica e testes de hipóteses  
-- Matplotlib | Seaborn | Plotly  
-- Streamlit  
-- SQL  
-- Git & GitHub  
+| Área | Ferramentas e conhecimentos |
+| --- | --- |
+| Programação e bancos de dados | Python, SQL, SQLite, PostgreSQL |
+| Manipulação de dados | Pandas, NumPy |
+| Business Intelligence | Tableau, Power BI, Excel |
+| Visualização de dados | Matplotlib, Seaborn, Plotly, Streamlit |
+| Estatística aplicada | Testes de hipóteses, testes A/B e análise exploratória |
+| Machine Learning | Classificação, regressão e segmentação |
+| Versionamento | Git e GitHub |
 
----
+## Competências de negócio
 
-## 📫 Contato
+- Análise e acompanhamento de indicadores de desempenho.
+- Gestão de processos e eficiência operacional.
+- Análise financeira e comercial.
+- Comportamento e retenção de clientes.
+- Comunicação de resultados e recomendações de negócio.
 
-- **LinkedIn:** https://www.linkedin.com/in/denise-duarte-a93b76230/  
-- **GitHub:** https://github.com/denise-analytics  
+## Outros projetos
 
-📌 *Portfólio em constante evolução.*
+Explore meu perfil no GitHub para conhecer os demais projetos de análise de dados.
 
+[Ver todos os repositórios](https://github.com/denise-analytics?tab=repositories)
 
+## Contato
+
+- [LinkedIn](https://www.linkedin.com/in/denise-duarte-analytics/)
+- [GitHub](https://github.com/denise-analytics)
+- E-mail: denise.analytics@gmail.com
